@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administration - Le Goût du Bonheur</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="admin.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="admin-body">
+    <!-- Login Section -->
+    <div id="login-section" class="login-container">
+        <div class="login-box">
+            <div class="login-header">
+                <img src="assets/images/logo.png" alt="Le Goût du Bonheur" class="login-logo">
+                <h2>Administration</h2>
+                <p>Connexion sécurisée</p>
+            </div>
+            <form id="login-form" class="login-form">
+                <div class="form-group">
+                    <label for="username">Nom d'utilisateur</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Mot de passe</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                <button type="submit" class="btn-primary">Se connecter</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard -->
+    <div id="admin-dashboard" class="admin-dashboard" style="display: none;">
+        <!-- Admin Header -->
+        <header class="admin-header">
+            <div class="admin-nav">
+                <div class="admin-logo">
+                    <img src="assets/images/logo.png" alt="Le Goût du Bonheur">
+                    <span>Administration</span>
+                </div>
+                <nav class="admin-menu">
+                    <a href="#dashboard" class="admin-link active" data-section="dashboard">
+                        <i class="fas fa-tachometer-alt"></i> Tableau de bord
+                    </a>
+                    <a href="#reservations" class="admin-link" data-section="reservations">
+                        <i class="fas fa-calendar-alt"></i> Réservations
+                    </a>
+                    <a href="#menu-management" class="admin-link" data-section="menu-management">
+                        <i class="fas fa-utensils"></i> Gestion du menu
+                    </a>
+                </nav>
+                <div class="admin-user">
+                    <span id="admin-username">Admin</span>
+                    <button id="logout-btn" class="btn-secondary">
+                        <i class="fas fa-sign-out-alt"></i> Déconnexion
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dashboard Section -->
+        <section id="dashboard-section" class="admin-section active">
+            <div class="admin-container">
+                <h1>Tableau de bord</h1>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <i class="fas fa-calendar-check"></i>
+                        <div class="stat-info">
+                            <h3 id="total-reservations">0</h3>
+                            <p>Réservations totales</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-clock"></i>
+                        <div class="stat-info">
+                            <h3 id="pending-reservations">0</h3>
+                            <p>En attente</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-check-circle"></i>
+                        <div class="stat-info">
+                            <h3 id="confirmed-reservations">0</h3>
+                            <p>Confirmées</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-utensils"></i>
+                        <div class="stat-info">
+                            <h3 id="menu-items-count">0</h3>
+                            <p>Plats au menu</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recent-reservations">
+                    <h2>Réservations récentes</h2>
+                    <div class="table-container">
+                        <table id="recent-reservations-table">
+                            <thead>
+                                <tr>
+                                    <th>Client</th>
+                                    <th>Date</th>
+                                    <th>Heure</th>
+                                    <th>Personnes</th>
+                                    <th>Statut</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Données chargées dynamiquement -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservations Section -->
+        <section id="reservations-section" class="admin-section">
+            <div class="admin-container">
+                <h1>Gestion des réservations</h1>
+                <div class="reservations-filters">
+                    <button class="filter-btn active" data-status="all">Toutes</button>
+                    <button class="filter-btn" data-status="pending">En attente</button>
+                    <button class="filter-btn" data-status="confirmed">Confirmées</button>
+                    <button class="filter-btn" data-status="cancelled">Annulées</button>
+                </div>
+                <div class="table-container">
+                    <table id="reservations-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Client</th>
+                                <th>Email</th>
+                                <th>Téléphone</th>
+                                <th>Date</th>
+                                <th>Heure</th>
+                                <th>Personnes</th>
+                                <th>Statut</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Données chargées dynamiquement -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Management Section -->
+        <section id="menu-management-section" class="admin-section">
+            <div class="admin-container">
+                <h1>Gestion du menu</h1>
+                <div class="menu-actions">
+                    <button id="add-menu-item-btn" class="btn-primary">
+                        <i class="fas fa-plus"></i> Ajouter un plat
+                    </button>
+                </div>
+                <div class="menu-categories">
+                    <button class="category-filter active" data-category="all">Tous</button>
+                    <button class="category-filter" data-category="entrees">Entrées</button>
+                    <button class="category-filter" data-category="plats">Plats</button>
+                    <button class="category-filter" data-category="desserts">Desserts</button>
+                </div>
+                <div class="menu-grid" id="admin-menu-grid">
+                    <!-- Plats chargés dynamiquement -->
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Modal pour ajouter/modifier un plat -->
+    <div id="menu-item-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2 id="modal-title">Ajouter un plat</h2>
+            <form id="menu-item-form">
+                <input type="hidden" id="item-id">
+                <div class="form-group">
+                    <label for="item-name">Nom du plat *</label>
+                    <input type="text" id="item-name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="item-description">Description</label>
+                    <textarea id="item-description" name="description" rows="3"></textarea>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="item-price">Prix (€) *</label>
+                        <input type="number" id="item-price" name="price" step="0.01" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="item-category">Catégorie *</label>
+                        <select id="item-category" name="category" required>
+                            <option value="">Choisir une catégorie</option>
+                            <option value="entrees">Entrées</option>
+                            <option value="plats">Plats principaux</option>
+                            <option value="desserts">Desserts</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="item-image">Image du plat</label>
+                    <input type="file" id="item-image" name="image" accept="image/*">
+                    <div id="image-preview"></div>
+                </div>
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="item-available" name="available" checked>
+                        Disponible
+                    </label>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn-secondary" id="cancel-btn">Annuler</button>
+                    <button type="submit" class="btn-primary">Sauvegarder</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="admin.js"></script>
+</body>
+</html>
+

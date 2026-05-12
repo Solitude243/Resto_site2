@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie - Le Goût du Bonheur</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/images/logo.png" alt="Le Goût du Bonheur" class="logo">
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="menu.html" class="nav-link">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a href="apropos.html" class="nav-link">À propos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="galerie.html" class="nav-link active">Galerie</a>
+                </li>
+                <li class="nav-item">
+                    <a href="reservation.html" class="nav-link">Réservation</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Galerie Photos</h1>
+            <p>Découvrez l'ambiance et les créations culinaires du Goût du Bonheur</p>
+        </div>
+    </section>
+
+    <!-- Galerie principale -->
+    <section class="gallery-main">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">Tout</button>
+                <button class="filter-btn" data-filter="restaurant">Restaurant</button>
+                <button class="filter-btn" data-filter="plats">Plats</button>
+                <button class="filter-btn" data-filter="ambiance">Ambiance</button>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="restaurant">
+                    <img src="assets/images/restaurant-interior-1.jpg" alt="Salle principale du restaurant">
+                    <div class="gallery-overlay">
+                        <h3>Salle principale</h3>
+                        <p>Notre salle élégante et chaleureuse</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="plats">
+                    <img src="assets/images/dish-1.jpg" alt="Plat gastronomique">
+                    <div class="gallery-overlay">
+                        <h3>Création du Chef</h3>
+                        <p>L'art de la gastronomie française</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="restaurant">
+                    <img src="assets/images/restaurant-interior-2.jpg" alt="Bar du restaurant">
+                    <div class="gallery-overlay">
+                        <h3>Notre bar</h3>
+                        <p>Espace cocktails et apéritifs</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="plats">
+                    <img src="assets/images/dish-2.jpg" alt="Entrée raffinée">
+                    <div class="gallery-overlay">
+                        <h3>Entrée signature</h3>
+                        <p>Finesse et élégance</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="plats">
+                    <img src="assets/images/dish-3.jpg" alt="Plat principal">
+                    <div class="gallery-overlay">
+                        <h3>Plat principal</h3>
+                        <p>Saveurs authentiques</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="plats">
+                    <img src="assets/images/dish-4.jpg" alt="Dessert maison">
+                    <div class="gallery-overlay">
+                        <h3>Dessert maison</h3>
+                        <p>Douceur et créativité</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="ambiance">
+                    <img src="assets/images/restaurant-interior-1.jpg" alt="Ambiance soirée">
+                    <div class="gallery-overlay">
+                        <h3>Ambiance soirée</h3>
+                        <p>Éclairage tamisé et romantique</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="ambiance">
+                    <img src="assets/images/restaurant-interior-2.jpg" alt="Service en salle">
+                    <div class="gallery-overlay">
+                        <h3>Service attentionné</h3>
+                        <p>Notre équipe à votre service</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section témoignages visuels -->
+    <section class="visual-testimonials">
+        <div class="container">
+            <h2 class="section-title">Moments partagés</h2>
+            <div class="testimonials-gallery">
+                <div class="testimonial-visual">
+                    <img src="assets/images/dish-1.jpg" alt="Dîner romantique">
+                    <div class="testimonial-content">
+                        <p>"Une soirée magique dans un cadre exceptionnel"</p>
+                        <cite>- Couple anniversaire</cite>
+                    </div>
+                </div>
+                <div class="testimonial-visual">
+                    <img src="assets/images/dish-2.jpg" alt="Repas de famille">
+                    <div class="testimonial-content">
+                        <p>"Un repas de famille inoubliable"</p>
+                        <cite>- Famille Dubois</cite>
+                    </div>
+                </div>
+                <div class="testimonial-visual">
+                    <img src="assets/images/dish-3.jpg" alt="Dîner d'affaires">
+                    <div class="testimonial-content">
+                        <p>"Le lieu parfait pour nos dîners d'affaires"</p>
+                        <cite>- Entreprise Martin & Co</cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Venez vivre l'expérience</h2>
+            <p>Réservez votre table et créez vos propres souvenirs au Goût du Bonheur</p>
+            <a href="reservation.html" class="btn-primary">Réserver une table</a>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close">&times;</span>
+        <img class="lightbox-content" id="lightbox-image">
+        <div class="lightbox-caption" id="lightbox-caption"></div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="assets/images/logo.png" alt="Le Goût du Bonheur" class="footer-logo">
+                    <p>Une expérience culinaire unique dans le cœur de Paris.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="apropos.html">À propos</a></li>
+                        <li><a href="reservation.html">Réservation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>123 Rue de la Gastronomie<br>75001 Paris, France</p>
+                    <p>Tél: 01 42 34 56 78</p>
+                    <p>Email: chadrackepenge@gmail.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Suivez-nous</h3>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/chadris.epenge.7" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Le Goût du Bonheur. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="galerie.js"></script>
+</body>
+</html>
+

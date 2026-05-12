@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Le Goût du Bonheur</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="assets/images/logo.png" alt="Le Goût du Bonheur" class="logo">
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a href="menu.html" class="nav-link active">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a href="apropos.html" class="nav-link">À propos</a>
+                </li>
+                <li class="nav-item">
+                    <a href="galerie.html" class="nav-link">Galerie</a>
+                </li>
+                <li class="nav-item">
+                    <a href="reservation.html" class="nav-link">Réservation</a>
+                </li>
+                <li class="nav-item">
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Notre Menu</h1>
+            <p>Découvrez notre sélection de plats raffinés</p>
+        </div>
+    </section>
+
+    <!-- Menu complet -->
+    <section class="full-menu">
+        <div class="container">
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="all">Tous</button>
+                <button class="category-btn" data-category="entrees">Entrées</button>
+                <button class="category-btn" data-category="plats">Plats Principaux</button>
+                <button class="category-btn" data-category="desserts">Desserts</button>
+            </div>
+
+            <div class="menu-section" id="entrees">
+                <h2>Entrées</h2>
+                <div class="menu-items" id="entrees-items">
+                    <div class="menu-dish">
+                        <div class="dish-image">
+                            <img src="assets/images/dish-1.jpg" alt="Foie gras poêlé">
+                        </div>
+                        <div class="dish-info">
+                            <h3>Foie gras poêlé</h3>
+                            <p>Chutney de figues, pain d'épices toasté</p>
+                            <span class="dish-price">28€</span>
+                        </div>
+                    </div>
+                    <div class="menu-dish">
+                        <div class="dish-image">
+                            <img src="assets/images/dish-2.jpg" alt="Velouté de châtaignes">
+                        </div>
+                        <div class="dish-info">
+                            <h3>Velouté de châtaignes</h3>
+                            <p>Émulsion de truffe, croûtons dorés</p>
+                            <span class="dish-price">18€</span>
+                        </div>
+                    </div>
+                    <div class="menu-dish">
+                        <div class="dish-image">
+                            <img src="assets/images/dish-3.jpg" alt="Tartare de saumon">
+                        </div>
+                        <div class="dish-info">
+                            <h3>Tartare de saumon</h3>
+                            <p>Avocat, citron vert, caviar d'Aquitaine</p>
+                            <span class="dish-price">22€</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-section" id="plats">
+                <h2>Plats Principaux</h2>
+                <div class="menu-items" id="plats-items">
+                    <div class="menu-dish">
+                        <div class="dish-image">
+                            <img src="assets/images/dish-4.jpg" alt="Bœuf de Charolais">
+                        </div>
+                        <div class="dish-info">
+                            <h3>Bœuf de Charolais</h3>
+                            <p>Jus au vin rouge, légumes de saison</p>
+                            <span class="dish-price">42€</span>
+                        </div>
+                    </div>
+                    <div class="menu-dish">
+                        <div class="dish-image">
+                            <img src="assets/images/dish-1.jpg" alt="Sole meunière">
+                        </div>
+                        <div class="dish-info">
+                            <h3>Sole meunière</h3>
+                            <p>Beurre noisette, pommes de terre grenaille</p>
+                            <span class="dish-price">38€</span>
+                        </div>
+                    </div>
+                    <div class="menu-dish">
+                        <div class="dish-image">
+                            <img src="assets/images/dish-2.jpg" alt="Canard aux cerises">
+                        </div>
+                        <div class="dish-info">
+                            <h3>Canard aux cerises</h3>
+                            <p>Confit de canard, sauce aux cerises griottes</p>
+                            <span class="dish-price">35€</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-section" id="desserts">
+                <h2>Desserts</h2>
+                <div class="menu-items" id="desserts-items">
+                    <div class="menu-dish">
+                        <div class="dish-image">
+                            <img src="assets/images/dish-3.jpg" alt="Tarte tatin">
+                        </div>
+                        <div class="dish-info">
+                            <h3>Tarte tatin</h3>
+                            <p>Glace vanille Bourbon, caramel beurre salé</p>
+                            <span class="dish-price">14€</span>
+                        </div>
+                    </div>
+                    <div class="menu-dish">
+                        <div class="dish-image">
+                            <img src="assets/images/dish-4.jpg" alt="Soufflé au Grand Marnier">
+                        </div>
+                        <div class="dish-info">
+                            <h3>Soufflé au Grand Marnier</h3>
+                            <p>Crème anglaise, zestes d'orange confits</p>
+                            <span class="dish-price">16€</span>
+                        </div>
+                    </div>
+                    <div class="menu-dish">
+                        <div class="dish-image">
+                            <img src="assets/images/dish-1.jpg" alt="Mille-feuille">
+                        </div>
+                        <div class="dish-info">
+                            <h3>Mille-feuille</h3>
+                            <p>Crème pâtissière vanille, fruits rouges</p>
+                            <span class="dish-price">12€</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Prêt à découvrir nos saveurs ?</h2>
+            <p>Réservez votre table dès maintenant pour une expérience culinaire inoubliable</p>
+            <a href="reservation.html" class="btn-primary">Réserver une table</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <img src="assets/images/logo.png" alt="Le Goût du Bonheur" class="footer-logo">
+                    <p>Une expérience culinaire unique dans le cœur de Paris.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="apropos.html">À propos</a></li>
+                        <li><a href="reservation.html">Réservation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <p>123 Rue de la Gastronomie<br>75001 Paris, France</p>
+                    <p>Tél: 01 42 34 56 78</p>
+                    <p>Email: chadrackepenge@gmail.com</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Suivez-nous</h3>
+                    <div class="shttps://www.facebook.com/profil.php?id=61583498385003ocial-links">
+                        <a href="" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Le Goût du Bonheur. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="menu.js"></script>
+</body>
+</html>
+
